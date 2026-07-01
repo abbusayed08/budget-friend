@@ -1,0 +1,26 @@
+[debug] [2026-07-01T10:59:53.122Z] ----------------------------------------------------------------------
+[debug] [2026-07-01T10:59:53.125Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\LENOVO\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js login --reauth --no-localhost
+[debug] [2026-07-01T10:59:53.125Z] CLI Version:   15.22.4
+[debug] [2026-07-01T10:59:53.125Z] Platform:      win32
+[debug] [2026-07-01T10:59:53.125Z] Node Version:  v24.18.0
+[debug] [2026-07-01T10:59:53.126Z] Detected Agent: github_copilot_vscode_agent
+[debug] [2026-07-01T10:59:53.126Z] Time:          Wed Jul 01 2026 16:29:53 GMT+0530 (India Standard Time)
+[debug] [2026-07-01T10:59:53.126Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-07-01T10:59:53.346Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-07-01T10:59:53.346Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"3e481874-6b73-49d6-8da9-415cb3167a67"}
+[debug] [2026-07-01T10:59:54.087Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-07-01T10:59:54.087Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"EIqZN3Vf1-RERY9ihYHAid-dOWtyBHSuxXME51mTLiM"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    3E481
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=lOFg1wXz31DiV0RzRbRxSWpMgFKf2pwsO_wVoyKQ6Xg&session=3e481874-6b73-49d6-8da9-415cb3167a67&attest=EIqZN3Vf1-RERY9ihYHAid-dOWtyBHSuxXME51mTLiM
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
